@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/kaix6">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Breaking+things+so+users+don't+have+to+🐞;E2E+%7C+Regression+%7C+Release+Runs;Test+Automation+with+AI+Agents+🤖;Maker+%26+3D-Printing+Enthusiast+🧩" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Breaking+things+so+users+don%27t+have+to+%F0%9F%90%9E;E2E+%7C+Regression+%7C+Release+Runs;Test+Automation+with+AI+Agents+%F0%9F%A4%96;Maker+%26+3D-Printing+Enthusiast+%F0%9F%A7%A9" alt="Typing SVG" />
   </a>
 </p>
 
@@ -40,8 +40,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaix6&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaix6&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaix6&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaix6&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaix6&theme=tokyonight" />
 </p>
 
 <p align="center">
@@ -49,7 +53,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaix6&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/36bcf7/kaix6" width="100%" alt="Contribution chart" />
 </p>
 
 <p align="center">
